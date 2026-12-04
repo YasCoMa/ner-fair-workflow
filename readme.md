@@ -147,6 +147,7 @@ The build of the singularity image is mandatory to use the workflow in a cluster
 
 ## Reference
 A complete report applying this tool in experiments can be found at https://github.com/YasCoMa/ner-fair-workflow/tree/master/experiment_report 
+Link: https://github.com/YasCoMa/ner-fair-workflow/blob/master/experiment_report/nerfairwf_pico_paper.pdf
 
 ## Bug Report
 Please, use the [Issues](https://github.com/YasCoMa/ner-fair-workflow/issues) tab to report any bug.
